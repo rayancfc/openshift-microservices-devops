@@ -1,0 +1,9 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - 02-app-config.yaml
+  - 03-mysql-pvc.yaml
+  - 04-mysql-deployment.yaml
+  - 05-backend-deployment.yaml
+  - 06-backend-sa.yaml
+  - 07-mysql-networkpolicy.yaml
